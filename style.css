@@ -1,0 +1,100 @@
+body {
+    background-color: rgb(255, 255, 255);
+
+}
+h1{
+    text-align: center;
+    color: black;
+}
+.Início{
+    background-color: rgb(116, 116, 100);
+    grid-template-rows: max-content;
+    text-align: center;
+    color: rgb(184, 23, 2);
+}
+.Menu{
+    text-align: center;
+    padding: 20px;
+    border: 1px blue;
+    margin-bottom: 15px;
+    font-size: 20px;
+
+}
+
+.links-menu{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px; 
+    margin-bottom: 20px; 
+}
+.links-menu a{
+    text-decoration: none;
+    color: rgb(255, 0, 0);
+    border: 1px dashed #000000;
+    padding:  7px 30px;
+    font-size: 15px;
+    font-size: 20px;
+ 
+}
+
+.principal{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+    border: 1px solid #07145f;
+}
+.cadastro form{
+    display: flex ;
+    flex-direction: column;
+}
+.cadastro input{
+    border-radius: 15px;
+}
+.Livros{
+    width: 45%;
+    background-color: rgb(255, 255, 255);
+    font-size: 25px;
+    size: 20%;
+    padding: 14px;
+}
+.cadastro{
+    width: 55%;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid#07145f;
+    padding: 5px;
+    
+}
+.cadastro label{
+   width: 100%; 
+padding: 5px;
+    font-size: 24px;
+}
+.cadastro button{
+    border-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    margin-top: 20px;
+    border-bottom-style: groove;
+    width: 100%;
+    padding: 15px;
+}
+.rodape{
+    text-align: center;
+    padding: 15px;
+    border: 1px dashed #777;
+}
+
+.rodape h2{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.rodape p {
+    font-size: 13px;
+    color: darkgray;
+}
+h3{
+    font-size: 35px;
+}
